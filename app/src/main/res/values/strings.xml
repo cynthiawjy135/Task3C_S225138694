@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">Task3C_S225138694</string>
+
+    <!--Question and choices list-->
+    <string name="q1">What is the function of an Activity in Android?</string>
+    <string name="q1_choice1">To store data</string>
+    <string name="q1_choice2">To provide UI</string> <!-- correct answer -->
+    <string name="q1_choice3">To manage network</string>
+
+    <string name="q2">What programming language used in Android?</string>
+    <string name="q2_choice1">Kotlin and PHP</string>
+    <string name="q2_choice2">JavaScript and Dart</string>
+    <string name="q2_choice3">Kotlin and Java</string> <!-- correct answer -->
+
+    <string name="q3">What is the purpose of AndroidManifest.xml file?</string>
+    <string name="q3_choice1">To declare app components and permissions</string> <!-- correct answer -->
+    <string name="q3_choice2">To design the network</string>
+    <string name="q3_choice3">To store temporary data</string>
+
+    <string name="q4">Which layout is used to arrange elements either vertically or horizontally?</string>
+    <string name="q4_choice1">Constraint Layout</string>
+    <string name="q4_choice2">Linear Layout</string> <!-- correct answer -->
+    <string name="q4_choice3">Frame Layout</string>
+
+    <string name="q5">Which component is used to pass data between Activities?</string>
+    <string name="q5_choice1">Fragment</string>
+    <string name="q5_choice2">Service</string>
+    <string name="q5_choice3">Intent</string> <!-- correct answer -->
+</resources>

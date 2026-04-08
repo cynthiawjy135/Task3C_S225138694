@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <integer name="q1_true_answer">2</integer>
+    <integer name="q2_true_answer">3</integer>
+    <integer name="q3_true_answer">1</integer>
+    <integer name="q4_true_answer">2</integer>
+    <integer name="q5_true_answer">3</integer>
+</resources>
