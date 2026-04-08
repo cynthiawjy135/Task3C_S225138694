@@ -3,6 +3,9 @@
     <style name="Base.Theme.Task3C_S225138694" parent="Theme.Material3.DayNight.NoActionBar">
         <!-- Customize your light theme here. -->
         <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+        <item name="android:background">@color/background</item>
+        <item name="android:textColor">@color/textColor</item>
+        <item name="colorPrimary">@color/primary</item>
     </style>
 
     <style name="Theme.Task3C_S225138694" parent="Base.Theme.Task3C_S225138694" />

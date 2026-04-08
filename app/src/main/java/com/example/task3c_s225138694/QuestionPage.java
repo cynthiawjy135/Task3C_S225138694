@@ -1,17 +1,20 @@
 package com.example.task3c_s225138694;
 
 import android.content.Intent;
+import android.content.SharedPreferences;
 import android.graphics.Color;
 import android.os.Bundle;
 import android.util.Log;
 import android.view.View;
 import android.widget.Button;
 import android.widget.ProgressBar;
+import android.widget.Switch;
 import android.widget.TextView;
 import android.widget.Toast;
 
 import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
+import androidx.appcompat.app.AppCompatDelegate;
 import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
@@ -29,13 +32,25 @@ public class QuestionPage extends AppCompatActivity {
     Button choice2;
     Button choice3;
     Button submit;
+    //Switch themeToggle; //TOGGLE THEME
     int counter = 1;
     int clicked_answer = 0;
     int score = 0;
 
+    //SharedPreferences prefs; //TOGGLE THEME
+
+    //TOGGLE THEME
+    //boolean isInitializing = true;
+
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
+
+        /*//TOGGLE THEME
+        prefs = getSharedPreferences("settings", MODE_PRIVATE);
+        boolean isDark = prefs.getBoolean("dark_mode", false);
+        */
+
         EdgeToEdge.enable(this);
         setContentView(R.layout.activity_question_page);
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
@@ -56,6 +71,30 @@ public class QuestionPage extends AppCompatActivity {
         choice1 =  findViewById(R.id.btnAnswer1);
         choice2 =  findViewById(R.id.btnAnswer2);
         choice3 =  findViewById(R.id.btnAnswer3);
+
+        /* //TOGGLE THEME
+        themeToggle = findViewById(R.id.switchDarkMode2);
+
+        themeToggle.setOnCheckedChangeListener(null);
+        themeToggle.setChecked(isDark);
+        isInitializing = false;
+
+        themeToggle.setOnCheckedChangeListener((buttonView, isChecked) -> {
+            if (isInitializing) return;
+
+            SharedPreferences.Editor editor = prefs.edit();
+            editor.putBoolean("dark_mode", isChecked);
+            editor.apply();
+
+            int currentMode = AppCompatDelegate.getDefaultNightMode();
+
+            if (isChecked && currentMode != AppCompatDelegate.MODE_NIGHT_YES) {
+                AppCompatDelegate.setDefaultNightMode(AppCompatDelegate.MODE_NIGHT_YES);
+            } else if (!isChecked && currentMode != AppCompatDelegate.MODE_NIGHT_NO) {
+                AppCompatDelegate.setDefaultNightMode(AppCompatDelegate.MODE_NIGHT_NO);
+            }
+
+        });*/
 
         loadQuestion();
 
